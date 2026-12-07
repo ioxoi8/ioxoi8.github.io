@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ioxoi8.github.io/debris/sitemap.xml
